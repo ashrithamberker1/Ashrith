@@ -1,4 +1,4 @@
-Ashrith Amberker 
+Ashrith Amberker,
 I am Senior global financial markets risk assessment and strategic capital allocation specialist ,
 Hobby:- Exploring new places, #Hodophile!
 Contact number:- 9113560724
